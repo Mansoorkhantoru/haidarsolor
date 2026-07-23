@@ -24,7 +24,8 @@ app.use(cors({
   origin: [
     "http://localhost:3000",
     "http://localhost:3002",
-    "https://moonlit-horse-f88d7d.netlify.app"
+    "https://moonlit-horse-f88d7d.netlify.app",
+    "https://symphonious-hotteok-04580a.netlify.app"
   ],
   credentials: true,
   methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
